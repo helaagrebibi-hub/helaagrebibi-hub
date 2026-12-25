@@ -25,4 +25,4 @@ Profil **data, BI et IA**, je recherche une **alternance de 2 ans à partir de s
 
 ### Me contacter
 
-[LinkedIn](https://www.linkedin.com/in/hela-agrebi-934a85334) · Français C2 · Anglais B2
+[LinkedIn](https://www.linkedin.com/in/hela-agrebi-934a85334) · Français courant · Anglais B2
