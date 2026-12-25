@@ -1,7 +1,7 @@
 ## Bonjour, je suis Hela 👋
 
-Élève ingénieure en **Génie Informatique à CY Tech** (Cergy), diplômée d'une licence en Informatique de Gestion spécialité **Business Intelligence**.
-Je recherche une **alternance de 2 ans à partir de septembre 2027** (rythme 2 semaines / 2 semaines) en **conseil Data & IA, IA générative ou Data Analytics**, en Île-de-France.
+Élève ingénieure en **Génie Informatique à CY Tech** (Cergy), en tronc commun, diplômée d'une licence en Informatique de Gestion spécialité **Business Intelligence**.
+Je recherche une **alternance de 2 ans à partir de septembre 2027** (rythme 2 semaines / 2 semaines), en Île-de-France, **ouverte à tous les métiers de l'informatique** : je choisirai ma spécialité en 3e année. J'ai déjà une expérience solide en **data, BI et automatisation avec l'IA**.
 
 ### Ce que je fais
 
@@ -10,6 +10,7 @@ Je recherche une **alternance de 2 ans à partir de septembre 2027** (rythme 2 s
 | Pipelines de données et ETL | n8n, APIs REST, PostgreSQL, nettoyage et dédoublonnage |
 | IA générative appliquée | intégration de LLM (Gemini), prompt engineering, sorties JSON structurées |
 | Analytics et BI | KPIs, dashboards (Streamlit, Plotly, React), recueil des besoins métier |
+| Développement | API REST Node.js / Express / TypeScript, React, Python, C# / .NET, SQL |
 
 ### Projets
 
@@ -20,7 +21,7 @@ Je recherche une **alternance de 2 ans à partir de septembre 2027** (rythme 2 s
 
 ### Compétences
 
-`Python` `SQL` `JavaScript` `TypeScript` · `n8n` `ETL` `APIs REST` · `PostgreSQL` `MongoDB` `SQL Server` · `LLM` `Gemini API` `Hugging Face` · `Streamlit` `Plotly` `React` · `Docker` `Git` · `Scrum` `UML`
+`Python` `SQL` `JavaScript` `TypeScript` `Java` `C` `C#` · `n8n` `ETL` `APIs REST` · `PostgreSQL` `MongoDB` `SQL Server` · `LLM` `Gemini API` `Hugging Face` · `Streamlit` `Plotly` `React` `Node.js` · `Docker` `Git` · `Scrum` `UML`
 
 ### Me contacter
 
