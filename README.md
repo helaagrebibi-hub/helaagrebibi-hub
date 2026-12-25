@@ -15,6 +15,7 @@ Je recherche une **alternance de 2 ans à partir de septembre 2027** (rythme 2 s
 
 | Projet | Description | Stack |
 |---|---|---|
+| [Plateforme BI SEO (PFE, WAOO Digital)](https://github.com/helaagrebibi-hub/plateforme-bi-seo) | Plateforme BI en équipe de 3 (Scrum) : 2 workflows ETL n8n vers PostgreSQL, moteur de 7 KPIs, couche LLM de qualification des mots-clés, dashboards React | n8n, PostgreSQL, TypeScript, React, Gemini API |
 | [Agent de veille emploi n8n + LLM](https://github.com/helaagrebibi-hub/veille-alternance-n8n) | Workflow hebdomadaire : collecte de 6 sources, filtrage par règles métier, notation des offres par un LLM, e-mail récapitulatif | n8n, Docker, JavaScript, Gmail API, Gemini API |
 
 ### Compétences
