@@ -1,16 +1,26 @@
-## Hi there 👋
+## Bonjour, je suis Hela 👋
 
-<!--
-**helaagrebibi-hub/helaagrebibi-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Élève ingénieure en **Génie Informatique à CY Tech** (Cergy), diplômée d'une licence en Informatique de Gestion spécialité **Business Intelligence**.
+Je recherche une **alternance de 2 ans à partir de septembre 2027** (rythme 2 semaines / 2 semaines) en **conseil Data & IA, IA générative ou Data Analytics**, en Île-de-France.
 
-Here are some ideas to get you started:
+### Ce que je fais
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Domaine | Compétences |
+|---|---|
+| Pipelines de données et ETL | n8n, APIs REST, PostgreSQL, nettoyage et dédoublonnage |
+| IA générative appliquée | intégration de LLM (Gemini), prompt engineering, sorties JSON structurées |
+| Analytics et BI | KPIs, dashboards (Streamlit, Plotly, React), recueil des besoins métier |
+
+### Projets
+
+| Projet | Description | Stack |
+|---|---|---|
+| [Agent de veille emploi n8n + LLM](https://github.com/helaagrebibi-hub/veille-alternance-n8n) | Workflow hebdomadaire : collecte de 6 sources, filtrage par règles métier, notation des offres par un LLM, e-mail récapitulatif | n8n, Docker, JavaScript, Gmail API, Gemini API |
+
+### Compétences
+
+`Python` `SQL` `JavaScript` `TypeScript` · `n8n` `ETL` `APIs REST` · `PostgreSQL` `MongoDB` `SQL Server` · `LLM` `Gemini API` `Hugging Face` · `Streamlit` `Plotly` `React` · `Docker` `Git` · `Scrum` `UML`
+
+### Me contacter
+
+[LinkedIn](https://www.linkedin.com/in/hela-agrebi-934a85334) · Français C2 · Anglais B2
