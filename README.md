@@ -1,7 +1,7 @@
 ## Bonjour, je suis Hela 👋
 
 Élève ingénieure en **Génie Informatique à CY Tech** (Cergy), en tronc commun, diplômée d'une licence en Informatique de Gestion spécialité **Business Intelligence**.
-Je recherche une **alternance de 2 ans à partir de septembre 2027** (rythme 2 semaines / 2 semaines), en Île-de-France, **ouverte à tous les métiers de l'informatique** : je choisirai ma spécialité en 3e année. J'ai déjà une expérience solide en **data, BI et automatisation avec l'IA**.
+Je recherche une **alternance de 2 ans à partir de septembre 2027** (rythme 2 semaines / 2 semaines), en Île-de-France, et je suis **ouverte à de nombreux métiers de l'informatique** : data et BI, IA et automatisation, conseil et audit IT, cybersécurité, gestion de projet SI, support et infrastructure. Je choisirai ma spécialité en 3e année.
 
 ### Ce que je fais
 
@@ -10,7 +10,7 @@ Je recherche une **alternance de 2 ans à partir de septembre 2027** (rythme 2 s
 | Pipelines de données et ETL | n8n, APIs REST, PostgreSQL, nettoyage et dédoublonnage |
 | IA générative appliquée | intégration de LLM (Gemini), prompt engineering, sorties JSON structurées |
 | Analytics et BI | KPIs, dashboards (Streamlit, Plotly, React), recueil des besoins métier |
-| Développement | API REST Node.js / Express / TypeScript, React, Python, C# / .NET, SQL |
+| Gestion de projet | Scrum, cahier des charges, modélisation UML, sprint reviews avec le client |
 
 ### Projets
 
